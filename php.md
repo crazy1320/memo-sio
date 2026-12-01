@@ -8,11 +8,14 @@
 
 ## Le code
 
-'''php 
 
-<?php
+'<?php
 
-$prenom = "Alexandre" ;
-echo "Bonjour" . $prenom ; 
+$prenom = "Alexandre" ; 
+
+echo "Bonjour" . 
+
+$prenom ; 
+
 ?> 
 
